@@ -1,0 +1,9 @@
+torch==2.8.0
+torchvision
+tensorflow==2.20.0
+keras==3.10.0
+scikit-learn
+numpy
+matplotlib
+seaborn
+pytest

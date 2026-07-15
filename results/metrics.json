@@ -1,0 +1,19 @@
+{
+  "dataset": "MNIST (60k train / 10k test, 28x28 grayscale)",
+  "epochs": {
+    "pytorch": 3,
+    "keras": 3
+  },
+  "pytorch": {
+    "test_accuracy": 0.9931,
+    "final_test_loss": 0.0195,
+    "device": "mps",
+    "train_seconds": 19.8
+  },
+  "keras": {
+    "test_accuracy": 0.9918,
+    "final_test_loss": 0.0254,
+    "device": "cpu/gpu (tensorflow-managed)",
+    "train_seconds": 164.9
+  }
+}

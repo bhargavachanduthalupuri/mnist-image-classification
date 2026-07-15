@@ -1,0 +1,19 @@
+# data (downloaded MNIST cache)
+data/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info
+.pytest_cache
+.DS_Store
+
+# large model artifacts (keep results/*.png and results/metrics.json)
+*.pt
+*.pth
+*.h5
+*.keras
+*.ckpt
+*.parquet
